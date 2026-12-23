@@ -26,3 +26,5 @@ Diagnosticati e risolti tramite *Server Logs* i colli di bottiglia di ragionamen
 | `transcripts/Chat_02_PurpleTeam_Linux_Audit_Detect[...].md` | Sessione Purple Team su Linux (`auditd` e detection) |
 
 > **Nota metodologica:** L'LLM locale accelera bozze, correlazioni e documentazione, ma non sostituisce la verifica manuale di log, comandi, regole di detection e IOC.
+>
+> Post e video walkthrough completo: https://lnkd.in/p/dA5puzgN
