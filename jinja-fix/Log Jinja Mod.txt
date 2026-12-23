@@ -1,0 +1,790 @@
+2026-12-02 15:03:28 [DEBUG]
+ 0.00.068.690 I srv  llama_server: initializing ...
+0.00.068.814 I srv  init_listene: The UI is disabled
+0.00.068.817 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+2026-12-02 15:03:28 [DEBUG]
+ 0.00.077.636 I srv    load_model: loading model 'G:\LLM Models\0bserverx\Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF\RVN-Q4_K_M-multilingual.gguf'
+2026-12-02 15:03:37 [DEBUG]
+ 0.09.268.798 W resolve_fused_ops: layer 3 is assigned to device Vulkan0 but Flash Attention over K/V rows is assigned to device CPU (usually due to missing support)
+0.09.268.804 W resolve_fused_ops: Flash Attention over K/V rows not supported, set to disabled
+2026-12-02 15:03:37 [DEBUG]
+ 0.09.319.058 I cmn          init: llama threadpool init, n_threads = 6
+2026-12-02 15:03:37 [DEBUG]
+ 0.09.382.810 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.09.382.816 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+0.09.382.816 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+2026-12-02 15:03:38 [DEBUG]
+ 0.09.879.488 I srv    load_model: loaded multimodal model, 'G:/LLM Models/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/mmproj-Qwen3.8-27B-Q8_0.gguf'
+2026-12-02 15:03:38 [DEBUG]
+ 0.09.933.975 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'true'
+2026-12-02 15:03:38 [DEBUG]
+ 0.09.937.817 I srv  server_run_i: model loaded
+2026-12-02 15:03:38 [DEBUG]
+ 0.09.939.069 I srv  server_on_li: listening on http://127.0.0.1:33024
+2026-12-02 15:03:55 [DEBUG]
+ Received request: GET to /v1/models
+2026-12-02 15:03:55  [INFO]
+ Returning {
+  "data": [
+    {
+      "id": "qwen3.8-27b-heretic-abliterated-uncensored",
+      "object": "model",
+      "owned_by": "organization_owner"
+    },
+    {
+      "id": "text-embedding-nomic-embed-text-v1.5",
+      "object": "model",
+      "owned_by": "organization_owner"
+    }
+  ],
+  "object": "list"
+}
+2026-12-02 15:05:57 [DEBUG]
+ Received request: POST to /v1/chat/completions with body  {
+  "model": "qwen3.8-27b-heretic-abliterated-uncensored",
+  "stream": true,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Sei un Senior Cybersecurity Engineer (Red Team, Bl... <Truncated in logs> ...ing* e pubblicare spam crypto. |\n[END CONTEXT 7]\n\n"
+    },
+    {
+      "role": "user",
+      "content": "Dai miei appunti in “PC GD Infostealer.md”, riassu... <Truncated in logs> ...rtamento del payload e gli IoC chiave documentati."
+    }
+  ],
+  "temperature": 0.6,
+  "max_tokens": 12288
+}
+2026-12-02 15:05:57  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Running chat completion on conversation with 2 messages.
+2026-12-02 15:05:57  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Streaming response...
+2026-12-02 15:05:57 [DEBUG]
+ 2.29.182.457 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+2.29.182.524 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+2026-12-02 15:05:57  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 0.0%
+2026-12-02 15:06:00  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 74.0%
+2026-12-02 15:06:00 [DEBUG]
+ 2.32.370.627 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2252, progress = 0.81, t =   3.19 s / 706.38 tokens per second
+2026-12-02 15:06:00  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 81.4%
+2026-12-02 15:06:01 [DEBUG]
+ 2.32.824.655 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2718, progress = 0.98, t =   3.64 s / 746.27 tokens per second
+2026-12-02 15:06:01  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 98.2%
+2026-12-02 15:06:02  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 99.9%
+2026-12-02 15:06:02 [DEBUG]
+ 2.33.592.055 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2764, progress = 1.00, t =   4.41 s / 626.83 tokens per second
+2026-12-02 15:06:02  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:06:05 [DEBUG]
+ 2.36.825.593 I slot print_timing: id  0 | task 0 | n_gen =    109, tg =  35.68 t/s, tg_3s =  36.01 t/s
+2026-12-02 15:06:08 [DEBUG]
+ 2.39.850.645 I slot print_timing: id  0 | task 0 | n_gen =    217, tg =  35.69 t/s, tg_3s =  35.70 t/s
+2026-12-02 15:06:11 [DEBUG]
+ 2.42.873.659 I slot print_timing: id  0 | task 0 | n_gen =    325, tg =  35.70 t/s, tg_3s =  35.73 t/s
+2026-12-02 15:06:14 [DEBUG]
+ 2.45.892.371 I slot print_timing: id  0 | task 0 | n_gen =    433, tg =  35.72 t/s, tg_3s =  35.78 t/s
+2026-12-02 15:06:17 [DEBUG]
+ 2.48.914.874 I slot print_timing: id  0 | task 0 | n_gen =    541, tg =  35.72 t/s, tg_3s =  35.73 t/s
+2026-12-02 15:06:20 [DEBUG]
+ 2.51.917.157 I slot print_timing: id  0 | task 0 | n_gen =    648, tg =  35.71 t/s, tg_3s =  35.64 t/s
+2026-12-02 15:06:23 [DEBUG]
+ 2.54.918.783
+2026-12-02 15:06:23 [DEBUG]
+ I slot print_timing: id  0 | task 0 | n_gen =    755, tg =  35.70 t/s, tg_3s =  35.65 t/s
+2026-12-02 15:06:24 [DEBUG]
+ 2.55.563.709 I slot print_timing: id  0 | task 0 | prompt eval time =    4615.78 ms /  2768 tokens (    1.67 ms per token,   599.68 tokens per second)
+2.55.563.713 I slot print_timing: id  0 | task 0 |        eval time =   21765.37 ms /   778 tokens (   28.01 ms per token,    35.70 tokens per second)
+2.55.563.714 I slot print_timing: id  0 | task 0 |       total time =   26381.15 ms /  3546 tokens
+2.55.563.715 I slot print_timing: id  0 | task 0 |    graphs reused =        774
+2.55.563.715 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+2026-12-02 15:06:24 [DEBUG]
+ 2.55.564.188 I slot      release: id  0 | task 0 | stop processing: n_tokens = 3545, truncated = 0
+2026-12-02 15:06:24  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Finished streaming response
+2026-12-02 15:06:56 [DEBUG]
+ Received request: POST to /v1/chat/completions with body  {
+  "model": "qwen3.8-27b-heretic-abliterated-uncensored",
+  "stream": true,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Sei un Senior Cybersecurity Engineer (Red Team, Bl... <Truncated in logs> ...senza avere root sul telefono. |\n[END CONTEXT 7]\n\n"
+    },
+    {
+      "role": "user",
+      "content": "Dai miei appunti in “PC GD Infostealer.md”, riassu... <Truncated in logs> ...rtamento del payload e gli IoC chiave documentati."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>Scaletta: Vettore (repack Dark Souls), payl... <Truncated in logs> ...prima), purga cookie, 2FA TOTP su tutti i servizi."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli IoC di quell’infostealer, scrivim... <Truncated in logs> ...ndo le regole del mio file Yara e Sigma fix v2.md\n"
+    }
+  ],
+  "temperature": 0.6,
+  "max_tokens": 12288
+}
+2026-12-02 15:06:56  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Running chat completion on conversation with 4 messages.
+2026-12-02 15:06:56  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Streaming response...
+2026-12-02 15:06:56 [DEBUG]
+ 3.27.671.472 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 3545, t_last = 175499865
+2026-12-02 15:06:56 [DEBUG]
+ 3.27.748.700 I slot launch_slot_: id  0 | task 783 | processing task, is_child = 0
+2026-12-02 15:06:56  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 0.0%
+2026-12-02 15:06:58  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 60.6%
+2026-12-02 15:07:00 [DEBUG]
+ 3.31.720.436 I slot print_timing: id  0 | task 783 | prompt processing, n_tokens =   2576, progress = 0.76, t =   3.97 s / 648.59 tokens per second
+2026-12-02 15:07:00  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 76.2%
+2026-12-02 15:07:00 [DEBUG]
+ 3.31.915.518 I slot print_timing: id  0 | task 783 | prompt processing, n_tokens =   2865, progress = 0.85, t =   4.17 s / 687.58 tokens per second
+2026-12-02 15:07:00  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 84.7%
+2026-12-02 15:07:00 [DEBUG]
+ 3.32.501.705 I slot print_timing: id  0 | task 783 | prompt processing, n_tokens =   3333, progress = 0.99, t =   4.75 s / 701.25 tokens per second
+2026-12-02 15:07:00  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 98.6%
+2026-12-02 15:07:01 [DEBUG]
+ 3.33.277.551 I slot print_timing: id  0 | task 783 | prompt processing, n_tokens =   3377, progress = 1.00, t =   5.53 s / 610.80 tokens per second
+2026-12-02 15:07:01  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 99.9%
+2026-12-02 15:07:01  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:07:04 [DEBUG]
+ 3.36.494.053 I slot print_timing: id  0 | task 783 | n_gen =    108, tg =  35.61 t/s, tg_3s =  35.94 t/s
+2026-12-02 15:07:07 [DEBUG]
+ 3.39.497.378 I slot print_timing: id  0 | task 783 | n_gen =    215, tg =  35.62 t/s, tg_3s =  35.63 t/s
+2026-12-02 15:07:10 [DEBUG]
+ 3.42.521.421 I slot print_timing: id  0 | task 783 | n_gen =    323, tg =  35.65 t/s, tg_3s =  35.71 t/s
+2026-12-02 15:07:14 [DEBUG]
+ 3.45.548.270 I slot print_timing: id  0 | task 783 | n_gen =    431, tg =  35.66 t/s, tg_3s =  35.68 t/s
+2026-12-02 15:07:17 [DEBUG]
+ 3.48.553.265 I slot print_timing: id  0 | task 783 | n_gen =    538, tg =  35.65 t/s, tg_3s =  35.61 t/s
+2026-12-02 15:07:20 [DEBUG]
+ 3.51.554.331 I slot print_timing: id  0 | task 783 | n_gen =    645, tg =  35.65 t/s, tg_3s =  35.65 t/s
+2026-12-02 15:07:23 [DEBUG]
+ 3.54.566.130 I slot print_timing: id  0 | task 783 | n_gen =    752, tg =  35.63 t/s, tg_3s =  35.53 t/s
+2026-12-02 15:07:26 [DEBUG]
+ 3.57.585.927 I slot print_timing: id  0 | task 783 | n_gen =    859, tg =  35.61 t/s, tg_3s =  35.43 t/s
+2026-12-02 15:07:29 [DEBUG]
+ 4.00.589.734 I slot print_timing: id  0 | task 783 | n_gen =    966, tg =  35.61 t/s, tg_3s =  35.62 t/s
+2026-12-02 15:07:32 [DEBUG]
+ 4.03.600.317 I slot print_timing: id  0 | task 783 | n_gen =   1073, tg =  35.60 t/s, tg_3s =  35.54 t/s
+2026-12-02 15:07:35 [DEBUG]
+ 4.06.607.829 I slot print_timing: id  0 | task 783 | n_gen =   1180, tg =  35.60 t/s, tg_3s =  35.58 t/s
+2026-12-02 15:07:38 [DEBUG]
+ 4.09.620.499 I slot print_timing: id  0 | task 783 | n_gen =   1287, tg =  35.59 t/s, tg_3s =  35.52 t/s
+2026-12-02 15:07:41 [DEBUG]
+ 4.12.631.656 I slot print_timing: id  0 | task 783 | n_gen =   1394, tg =  35.59 t/s, tg_3s =  35.53 t/s
+2026-12-02 15:07:44 [DEBUG]
+ 4.15.647.528 I slot print_timing: id  0 | task 783 | n_gen =   1501, tg =  35.58 t/s, tg_3s =  35.48 t/s
+2026-12-02 15:07:47 [DEBUG]
+ 4.18.669.364 I slot print_timing: id  0 | task 783 | n_gen =   1608, tg =  35.57 t/s, tg_3s =  35.41 t/s
+2026-12-02 15:07:50 [DEBUG]
+ 4.21.686.735 I slot print_timing: id  0 | task 783 | n_gen =   1715, tg =  35.56 t/s, tg_3s =  35.46 t/s
+2026-12-02 15:07:52 [DEBUG]
+ 4.24.341.302 I slot print_timing: id  0 | task 783 | prompt eval time =    5740.26 ms /  3381 tokens (    1.70 ms per token,   589.00 tokens per second)
+4.24.341.307 I slot print_timing: id  0 | task 783 |        eval time =   50852.31 ms /  1809 tokens (   28.13 ms per token,    35.55 tokens per second)
+4.24.341.307 I slot print_timing: id  0 | task 783 |       total time =   56592.56 ms /  5190 tokens
+2026-12-02 15:07:52 [DEBUG]
+ 4.24.341.308 I slot print_timing: id  0 | task 783 |    graphs reused =       2574
+4.24.341.309 I slot print_timing: id  0 | task 783 |   graph reallocs =          0    /     0        (same size) / (changed size)
+4.24.341.530 I slot      release: id  0 | task 783 | stop processing: n_tokens = 5189, truncated = 0
+2026-12-02 15:07:52  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Finished streaming response
+2026-12-02 15:08:25 [DEBUG]
+ Received request: POST to /v1/chat/completions with body  {
+  "model": "qwen3.8-27b-heretic-abliterated-uncensored",
+  "stream": true,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Sei un Senior Cybersecurity Engineer (Red Team, Bl... <Truncated in logs> ...vio di spam a tema criptovalute.\n[END CONTEXT 7]\n\n"
+    },
+    {
+      "role": "user",
+      "content": "Dai miei appunti in “PC GD Infostealer.md”, riassu... <Truncated in logs> ...rtamento del payload e gli IoC chiave documentati."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>Scaletta: Vettore (repack Dark Souls), payl... <Truncated in logs> ...prima), purga cookie, 2FA TOTP su tutti i servizi."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli IoC di quell’infostealer, scrivim... <Truncated in logs> ...ndo le regole del mio file Yara e Sigma fix v2.md\n"
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente vuole una regola YARA per l'infost... <Truncated in logs> ...Sigma ti allerta in tempo reale sul comportamento."
+    },
+    {
+      "role": "user",
+      "content": "Analizza in profondità tutti gli estratti disponib... <Truncated in logs> ...udere l’indagine (es. hash, PCAP, C2, Event Logs)."
+    }
+  ],
+  "temperature": 0.6,
+  "max_tokens": 12288
+}
+2026-12-02 15:08:25  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Running chat completion on conversation with 6 messages.
+2026-12-02 15:08:25  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Streaming response...
+2026-12-02 15:08:25 [DEBUG]
+ 4.57.220.611 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 5189, t_last = 264277207
+2026-12-02 15:08:25  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 0.0%
+2026-12-02 15:08:25 [DEBUG]
+ 4.57.356.310 I slot launch_slot_: id  0 | task 2598 | processing task, is_child = 0
+2026-12-02 15:08:28  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 40.3%
+2026-12-02 15:08:29 [DEBUG]
+ 5.01.346.624 I slot print_timing: id  0 | task 2598 | prompt processing, n_tokens =   2891, progress = 0.57, t =   3.99 s / 724.51 tokens per second
+2026-12-02 15:08:29  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 56.8%
+2026-12-02 15:08:31 [DEBUG]
+ 5.02.792.257 I slot print_timing: id  0 | task 2598 | prompt processing, n_tokens =   3648, progress = 0.72, t =   5.44 s / 671.09 tokens per second
+2026-12-02 15:08:31  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 71.7%
+2026-12-02 15:08:32 [DEBUG]
+ 5.04.046.734 I slot print_timing: id  0 | task 2598 | prompt processing, n_tokens =   4570, progress = 0.90, t =   6.69 s / 683.07 tokens per second
+2026-12-02 15:08:32  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 89.9%
+2026-12-02 15:08:33 [DEBUG]
+ 5.04.808.552 I slot print_timing: id  0 | task 2598 | prompt processing, n_tokens =   4982, progress = 0.98, t =   7.45 s / 668.53 tokens per second
+2026-12-02 15:08:33  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 98.0%
+2026-12-02 15:08:33  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 99.9%
+2026-12-02 15:08:33 [DEBUG]
+ 5.05.535.030 I slot print_timing: id  0 | task 2598 | prompt processing, n_tokens =   5082, progress = 1.00, t =   8.18 s / 621.37 tokens per second
+2026-12-02 15:08:34  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:08:37 [DEBUG]
+ 5.08.856.497 I slot print_timing: id  0 | task 2598 | n_gen =    108, tg =  35.57 t/s, tg_3s =  35.90 t/s
+2026-12-02 15:08:40 [DEBUG]
+ 5.11.863.844 I slot print_timing: id  0 | task 2598 | n_gen =    215, tg =  35.57 t/s, tg_3s =  35.58 t/s
+2026-12-02 15:08:43 [DEBUG]
+ 5.14.878.373 I slot print_timing: id  0 | task 2598 | n_gen =    322, tg =  35.55 t/s, tg_3s =  35.49 t/s
+2026-12-02 15:08:46 [DEBUG]
+ 5.17.902.341 I slot print_timing: id  0 | task 2598 | n_gen =    429, tg =  35.51 t/s, tg_3s =  35.38 t/s
+2026-12-02 15:08:49 [DEBUG]
+ 5.20.918.049 I slot print_timing: id  0 | task 2598 | n_gen =    535, tg =  35.44 t/s, tg_3s =  35.15 t/s
+2026-12-02 15:08:52 [DEBUG]
+ 5.23.920.503 I slot print_timing: id  0 | task 2598 | n_gen =    640, tg =  35.36 t/s, tg_3s =  34.97 t/s
+2026-12-02 15:08:55 [DEBUG]
+ 5.26.948.337 I slot print_timing: id  0 | task 2598 | n_gen =    746, tg =  35.31 t/s, tg_3s =  35.01 t/s
+2026-12-02 15:08:58 [DEBUG]
+ 5.29.952.760 I slot print_timing: id  0 | task 2598 | n_gen =    851, tg =  35.26 t/s, tg_3s =  34.95 t/s
+2026-12-02 15:09:01 [DEBUG]
+ 5.32.980.903 I slot print_timing: id  0 | task 2598 | n_gen =    957, tg =  35.23 t/s, tg_3s =  35.00 t/s
+2026-12-02 15:09:04 [DEBUG]
+ 5.36.004.562 I slot print_timing: id  0 | task 2598 | n_gen =   1061, tg =  35.15 t/s, tg_3s =  34.40 t/s
+2026-12-02 15:09:07 [DEBUG]
+ 5.39.020.047 I slot print_timing: id  0 | task 2598 | n_gen =   1162, tg =  35.00 t/s, tg_3s =  33.49 t/s
+2026-12-02 15:09:10 [DEBUG]
+ 5.42.025.323 I slot print_timing: id  0 | task 2598 | n_gen =   1267, tg =  34.99 t/s, tg_3s =  34.94 t/s
+2026-12-02 15:09:13 [DEBUG]
+ 5.45.036.389 I slot print_timing: id  0 | task 2598 | n_gen =   1372, tg =  34.99 t/s, tg_3s =  34.87 t/s
+2026-12-02 15:09:16 [DEBUG]
+ 5.48.063.810 I slot print_timing: id  0 | task 2598 | n_gen =   1478, tg =  34.99 t/s, tg_3s =  35.01 t/s
+2026-12-02 15:09:19 [DEBUG]
+ 5.51.075.446 I slot print_timing: id  0 | task 2598 | n_gen =   1583, tg =  34.98 t/s, tg_3s =  34.86 t/s
+2026-12-02 15:09:22 [DEBUG]
+ 5.54.080.654 I slot print_timing: id  0 | task 2598 | n_gen =   1688, tg =  34.98 t/s, tg_3s =  34.94 t/s
+2026-12-02 15:09:25 [DEBUG]
+ 5.57.091.352 I slot print_timing: id  0 | task 2598 | n_gen =   1793, tg =  34.97 t/s, tg_3s =  34.88 t/s
+2026-12-02 15:09:28 [DEBUG]
+ 6.00.103.367 I slot print_timing: id  0 | task 2598 | n_gen =   1896, tg =  34.93 t/s, tg_3s =  34.20 t/s
+2026-12-02 15:09:31 [DEBUG]
+ 6.03.106.573 I slot print_timing: id  0 | task 2598 | n_gen =   1998, tg =  34.88 t/s, tg_3s =  33.96 t/s
+2026-12-02 15:09:34 [DEBUG]
+ 6.06.113.502 I slot print_timing: id  0 | task 2598 | n_gen =   2103, tg =  34.88 t/s, tg_3s =  34.92 t/s
+2026-12-02 15:09:37 [DEBUG]
+ 6.09.137.545 I slot print_timing: id  0 | task 2598 | n_gen =   2209, tg =  34.89 t/s, tg_3s =  35.05 t/s
+2026-12-02 15:09:40 [DEBUG]
+ 6.12.155.875 I slot print_timing: id  0 | task 2598 | n_gen =   2315, tg =  34.90 t/s, tg_3s =  35.12 t/s
+2026-12-02 15:09:43 [DEBUG]
+ 6.15.158.339 I slot print_timing: id  0 | task 2598 | n_gen =   2420, tg =  34.90 t/s, tg_3s =  34.97 t/s
+2026-12-02 15:09:46 [DEBUG]
+ 6.18.160.498 I slot print_timing: id  0 | task 2598 | n_gen =   2520, tg =  34.84 t/s, tg_3s =  33.31 t/s
+2026-12-02 15:09:49 [DEBUG]
+ 6.21.161.263 I slot print_timing: id  0 | task 2598 | n_gen =   2620, tg =  34.77 t/s, tg_3s =  33.32 t/s
+2026-12-02 15:09:52 [DEBUG]
+ 6.24.162.463 I slot print_timing: id  0 | task 2598 | n_gen =   2724, tg =  34.77 t/s, tg_3s =  34.65 t/s
+2026-12-02 15:09:55 [DEBUG]
+ 6.27.184.067 I slot print_timing: id  0 | task 2598 | n_gen =   2829, tg =  34.77 t/s, tg_3s =  34.75 t/s
+2026-12-02 15:09:58 [DEBUG]
+ 6.30.192.995 I slot print_timing: id  0 | task 2598 | n_gen =   2932, tg =  34.75 t/s, tg_3s =  34.23 t/s
+2026-12-02 15:10:01 [DEBUG]
+ 6.33.198.326 I slot print_timing: id  0 | task 2598 | n_gen =   3036, tg =  34.75 t/s, tg_3s =  34.61 t/s
+2026-12-02 15:10:04 [DEBUG]
+ 6.36.209.458 I slot print_timing: id  0 | task 2598 | n_gen =   3141, tg =  34.75 t/s, tg_3s =  34.87 t/s
+2026-12-02 15:10:07 [DEBUG]
+ 6.39.225.074 I slot print_timing: id  0 | task 2598 | n_gen =   3246, tg =  34.75 t/s, tg_3s =  34.82 t/s
+2026-12-02 15:10:10 [DEBUG]
+ 6.42.229.864 I slot print_timing: id  0 | task 2598 | n_gen =   3351, tg =  34.76 t/s, tg_3s =  34.94 t/s
+2026-12-02 15:10:13 [DEBUG]
+ 6.45.242.007 I slot print_timing: id  0 | task 2598 | n_gen =   3456, tg =  34.76 t/s, tg_3s =  34.86 t/s
+2026-12-02 15:10:16 [DEBUG]
+ 6.48.250.167 I slot print_timing: id  0 | task 2598 | n_gen =   3561, tg =  34.76 t/s, tg_3s =  34.91 t/s
+2026-12-02 15:10:19 [DEBUG]
+ 6.51.266.841 I slot print_timing: id  0 | task 2598 | n_gen =   3666, tg =  34.77 t/s, tg_3s =  34.81 t/s
+2026-12-02 15:10:22 [DEBUG]
+ 6.54.283.068 I slot print_timing: id  0 | task 2598 | n_gen =   3771, tg =  34.77 t/s, tg_3s =  34.81 t/s
+2026-12-02 15:10:23 [DEBUG]
+ 6.54.541.398 I slot print_timing: id  0 | task 2598 | prompt eval time =    8491.96 ms /  5086 tokens (    1.67 ms per token,   598.92 tokens per second)
+6.54.541.403 I slot print_timing: id  0 | task 2598 |        eval time =  108693.09 ms /  3780 tokens (   28.76 ms per token,    34.77 tokens per second)
+6.54.541.403 I slot print_timing: id  0 | task 2598 |       total time =  117185.05 ms /  8866 tokens
+6.54.541.404 I slot print_timing: id  0 | task 2598 |    graphs reused =       6337
+6.54.541.405 I slot print_timing: id  0 | task 2598 |   graph reallocs =          0    /     0        (same size) / (changed size)
+6.54.541.647 I slot      release: id  0 | task 2598 | stop processing: n_tokens = 8865, truncated = 0
+2026-12-02 15:10:23  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Finished streaming response
+2026-12-02 15:10:27 [DEBUG]
+ Received request: POST to /v1/chat/completions with body  {
+  "model": "qwen3.8-27b-heretic-abliterated-uncensored",
+  "stream": true,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Sei un Senior Cybersecurity Engineer (Red Team, Bl... <Truncated in logs> ... con privilegi amministrativi. |\n[END CONTEXT 7]\n\n"
+    },
+    {
+      "role": "user",
+      "content": "Dai miei appunti in “PC GD Infostealer.md”, riassu... <Truncated in logs> ...rtamento del payload e gli IoC chiave documentati."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>Scaletta: Vettore (repack Dark Souls), payl... <Truncated in logs> ...prima), purga cookie, 2FA TOTP su tutti i servizi."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli IoC di quell’infostealer, scrivim... <Truncated in logs> ...ndo le regole del mio file Yara e Sigma fix v2.md\n"
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente vuole una regola YARA per l'infost... <Truncated in logs> ...Sigma ti allerta in tempo reale sul comportamento."
+    },
+    {
+      "role": "user",
+      "content": "Analizza in profondità tutti gli estratti disponib... <Truncated in logs> ...udere l’indagine (es. hash, PCAP, C2, Event Logs)."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente chiede un'analisi approfondita e c... <Truncated in logs> ...secuzione in sandbox per software non certificato."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli artefatti reali documentati in “P... <Truncated in logs> ...a. Non scrivere script PowerShell in questo turno."
+    }
+  ],
+  "temperature": 0.6,
+  "max_tokens": 12288
+}
+2026-12-02 15:10:27  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Running chat completion on conversation with 8 messages.
+2026-12-02 15:10:27  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Streaming response...
+2026-12-02 15:10:27 [DEBUG]
+ 6.59.250.765 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 8865, t_last = 414477325
+2026-12-02 15:10:27 [DEBUG]
+ 6.59.440.473 I slot launch_slot_: id  0 | task 6385 | processing task, is_child = 0
+2026-12-02 15:10:27  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 0.0%
+2026-12-02 15:10:30  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 22.5%
+2026-12-02 15:10:32  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 35.5%
+2026-12-02 15:10:32 [DEBUG]
+ 7.04.276.692 I slot print_timing: id  0 | task 6385 | prompt processing, n_tokens =   3224, progress = 0.35, t =   4.84 s / 666.64 tokens per second
+2026-12-02 15:10:33  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 43.8%
+2026-12-02 15:10:33 [DEBUG]
+ 7.05.465.662 I slot print_timing: id  0 | task 6385 | prompt processing, n_tokens =   3981, progress = 0.44, t =   6.03 s / 660.73 tokens per second
+2026-12-02 15:10:36  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 66.4%
+2026-12-02 15:10:36 [DEBUG]
+ 7.08.445.143 I slot print_timing: id  0 | task 6385 | prompt processing, n_tokens =   6029, progress = 0.66, t =   9.00 s / 669.55 tokens per second
+2026-12-02 15:10:40 [DEBUG]
+ 7.11.871.887 I slot print_timing: id  0 | task 6385 | prompt processing, n_tokens =   8077, progress = 0.89, t =  12.43 s / 649.73 tokens per second
+2026-12-02 15:10:40  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 88.9%
+2026-12-02 15:10:41 [DEBUG]
+ 7.12.742.784 I slot print_timing: id  0 | task 6385 | prompt processing, n_tokens =   8569, progress = 0.94, t =  13.30 s / 644.18 tokens per second
+2026-12-02 15:10:41  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 94.3%
+2026-12-02 15:10:42 [DEBUG]
+ 7.13.654.022
+2026-12-02 15:10:42 [DEBUG]
+ I slot print_timing: id  0 | task 6385 | prompt processing, n_tokens =   8971, progress = 0.99, t =  14.21 s / 631.16 tokens per second
+2026-12-02 15:10:42  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 98.7%
+2026-12-02 15:10:42 [DEBUG]
+ 7.14.419.340 I slot print_timing: id  0 | task 6385 | prompt processing, n_tokens =   9081, progress = 1.00, t =  14.98 s / 606.26 tokens per second
+2026-12-02 15:10:42  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:10:43  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:10:46 [DEBUG]
+ 7.17.768.517 I slot print_timing: id  0 | task 6385 | n_gen =    106, tg =  34.78 t/s, tg_3s =  35.11 t/s
+2026-12-02 15:10:49 [DEBUG]
+ 7.20.783.125 I slot print_timing: id  0 | task 6385 | n_gen =    210, tg =  34.64 t/s, tg_3s =  34.50 t/s
+2026-12-02 15:10:52 [DEBUG]
+ 7.23.802.737 I slot print_timing: id  0 | task 6385 | n_gen =    315, tg =  34.68 t/s, tg_3s =  34.77 t/s
+2026-12-02 15:10:55 [DEBUG]
+ 7.26.826.652 I slot print_timing: id  0 | task 6385 | n_gen =    420, tg =  34.69 t/s, tg_3s =  34.72 t/s
+2026-12-02 15:10:58 [DEBUG]
+ 7.29.851.787 I slot print_timing: id  0 | task 6385 | n_gen =    525, tg =  34.70 t/s, tg_3s =  34.71 t/s
+2026-12-02 15:11:01 [DEBUG]
+ 7.32.852.417 I slot print_timing: id  0 | task 6385 | n_gen =    629, tg =  34.69 t/s, tg_3s =  34.66 t/s
+2026-12-02 15:11:04 [DEBUG]
+ 7.35.854.321 I slot print_timing: id  0 | task 6385 | n_gen =    733, tg =  34.68 t/s, tg_3s =  34.64 t/s
+2026-12-02 15:11:07 [DEBUG]
+ 7.38.870.717 I slot print_timing: id  0 | task 6385 | n_gen =    838, tg =  34.70 t/s, tg_3s =  34.81 t/s
+2026-12-02 15:11:10 [DEBUG]
+ 7.41.893.782 I slot print_timing: id  0 | task 6385 | n_gen =    943, tg =  34.70 t/s, tg_3s =  34.73 t/s
+2026-12-02 15:11:13 [DEBUG]
+ 7.44.914.755 I slot print_timing: id  0 | task 6385 | n_gen =   1048, tg =  34.71 t/s, tg_3s =  34.76 t/s
+2026-12-02 15:11:16 [DEBUG]
+ 7.47.914.757 I slot print_timing: id  0 | task 6385 | n_gen =   1152, tg =  34.71 t/s, tg_3s =  34.67 t/s
+2026-12-02 15:11:19 [DEBUG]
+ 7.50.925.418 I slot print_timing: id  0 | task 6385 | n_gen =   1256, tg =  34.69 t/s, tg_3s =  34.54 t/s
+2026-12-02 15:11:22 [DEBUG]
+ 7.53.948.652 I slot print_timing: id  0 | task 6385 | n_gen =   1361, tg =  34.69 t/s, tg_3s =  34.73 t/s
+2026-12-02 15:11:25 [DEBUG]
+ 7.56.975.717 I slot print_timing: id  0 | task 6385 | n_gen =   1466, tg =  34.69 t/s, tg_3s =  34.69 t/s
+2026-12-02 15:11:28 [DEBUG]
+ 7.59.993.296 I slot print_timing: id  0 | task 6385 | n_gen =   1571, tg =  34.70 t/s, tg_3s =  34.80 t/s
+2026-12-02 15:11:31 [DEBUG]
+ 8.03.014.722 I slot print_timing: id  0 | task 6385 | n_gen =   1676, tg =  34.70 t/s, tg_3s =  34.75 t/s
+2026-12-02 15:11:33 [DEBUG]
+ 8.04.676.589 I slot print_timing: id  0 | task 6385 | prompt eval time =   15309.29 ms /  9085 tokens (    1.69 ms per token,   593.43 tokens per second)
+8.04.676.594 I slot print_timing: id  0 | task 6385 |        eval time =   49926.79 ms /  1733 tokens (   28.83 ms per token,    34.69 tokens per second)
+8.04.676.594 I slot print_timing: id  0 | task 6385 |       total time =   65236.08 ms / 10818 tokens
+8.04.676.595 I slot print_timing: id  0 | task 6385 |    graphs reused =       8061
+8.04.676.595 I slot print_timing: id  0 | task 6385 |   graph reallocs =          0    /     0        (same size) / (changed size)
+2026-12-02 15:11:33 [DEBUG]
+ 8.04.676.910 I slot      release: id  0 | task 6385 | stop processing: n_tokens = 10817, truncated = 0
+2026-12-02 15:11:33  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Finished streaming response
+2026-12-02 15:11:42 [DEBUG]
+ Received request: POST to /v1/chat/completions with body  {
+  "model": "qwen3.8-27b-heretic-abliterated-uncensored",
+  "stream": true,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Sei un Senior Cybersecurity Engineer (Red Team, Bl... <Truncated in logs> ... come una \"Checklist Operativa\".\n[END CONTEXT 7]\n\n"
+    },
+    {
+      "role": "user",
+      "content": "Dai miei appunti in “PC GD Infostealer.md”, riassu... <Truncated in logs> ...rtamento del payload e gli IoC chiave documentati."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>Scaletta: Vettore (repack Dark Souls), payl... <Truncated in logs> ...prima), purga cookie, 2FA TOTP su tutti i servizi."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli IoC di quell’infostealer, scrivim... <Truncated in logs> ...ndo le regole del mio file Yara e Sigma fix v2.md\n"
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente vuole una regola YARA per l'infost... <Truncated in logs> ...Sigma ti allerta in tempo reale sul comportamento."
+    },
+    {
+      "role": "user",
+      "content": "Analizza in profondità tutti gli estratti disponib... <Truncated in logs> ...udere l’indagine (es. hash, PCAP, C2, Event Logs)."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente chiede un'analisi approfondita e c... <Truncated in logs> ...secuzione in sandbox per software non certificato."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli artefatti reali documentati in “P... <Truncated in logs> ...a. Non scrivere script PowerShell in questo turno."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente vuole una regola Sigma multi-docum... <Truncated in logs> ...nza la catena staging → persistenza del payload. |"
+    },
+    {
+      "role": "user",
+      "content": "Perfetto. Ora, sugli stessi identici artefatti del... <Truncated in logs> ...gli ultimi 7 giorni, con export opzionale in JSON."
+    }
+  ],
+  "temperature": 0.6,
+  "max_tokens": 12288
+}
+2026-12-02 15:11:42  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Running chat completion on conversation with 10 messages.
+2026-12-02 15:11:42  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Streaming response...
+2026-12-02 15:11:42 [DEBUG]
+ 8.13.608.075 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 10817, t_last = 484612588
+2026-12-02 15:11:42 [DEBUG]
+ 8.13.834.864 I slot launch_slot_: id  0 | task 8127 | processing task, is_child = 0
+2026-12-02 15:11:42  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 0.0%
+2026-12-02 15:11:44  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 20.3%
+2026-12-02 15:11:46 [DEBUG]
+ 8.17.821.645 I slot print_timing: id  0 | task 8127 | prompt processing, n_tokens =   2891, progress = 0.29, t =   3.99 s / 725.15 tokens per second
+2026-12-02 15:11:46  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 28.7%
+2026-12-02 15:11:47 [DEBUG]
+ 8.19.284.936 I slot print_timing: id  0 | task 8127 | prompt processing, n_tokens =   3648, progress = 0.36, t =   5.45 s / 669.35 tokens per second
+2026-12-02 15:11:47  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 36.2%
+2026-12-02 15:11:50 [DEBUG]
+ 8.22.193.685 I slot print_timing: id  0 | task 8127 | prompt processing, n_tokens =   5696, progress = 0.57, t =   8.36 s / 681.44 tokens per second
+2026-12-02 15:11:50  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 56.6%
+2026-12-02 15:11:54 [DEBUG]
+ 8.25.578.013 I slot print_timing: id  0 | task 8127 | prompt processing, n_tokens =   7744, progress = 0.77, t =  11.74 s / 659.45 tokens per second
+2026-12-02 15:11:54  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 76.9%
+2026-12-02 15:11:57 [DEBUG]
+ 8.29.094.937 I slot print_timing: id  0 | task 8127 | prompt processing, n_tokens =   9550, progress = 0.95, t =  15.26 s / 625.82 tokens per second
+2026-12-02 15:11:57  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 94.9%
+2026-12-02 15:11:58 [DEBUG]
+ 8.29.719.319 I slot print_timing: id  0 | task 8127 | prompt processing, n_tokens =   9984, progress = 0.99, t =  15.88 s / 628.54 tokens per second
+2026-12-02 15:11:58  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 99.2%
+2026-12-02 15:11:59 [DEBUG]
+ 8.30.550.957 I slot print_timing: id  0 | task 8127 | prompt processing, n_tokens =  10062, progress = 1.00, t =  16.72 s / 601.94 tokens per second
+2026-12-02 15:11:59  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:11:59  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:12:02 [DEBUG]
+ 8.33.882.351 I slot print_timing: id  0 | task 8127 | n_gen =    106, tg =  34.71 t/s, tg_3s =  35.04 t/s
+2026-12-02 15:12:05 [DEBUG]
+ 8.36.910.740 I slot print_timing: id  0 | task 8127 | n_gen =    211, tg =  34.69 t/s, tg_3s =  34.67 t/s
+2026-12-02 15:12:08 [DEBUG]
+ 8.39.932.923 I slot print_timing: id  0 | task 8127 | n_gen =    316, tg =  34.71 t/s, tg_3s =  34.74 t/s
+2026-12-02 15:12:11 [DEBUG]
+ 8.42.938.446 I slot print_timing: id  0 | task 8127 | n_gen =    420, tg =  34.68 t/s, tg_3s =  34.60 t/s
+2026-12-02 15:12:14 [DEBUG]
+ 8.45.965.747 I slot print_timing: id  0 | task 8127 | n_gen =    525, tg =  34.68 t/s, tg_3s =  34.68 t/s
+2026-12-02 15:12:17 [DEBUG]
+ 8.48.974.831 I slot print_timing: id  0 | task 8127 | n_gen =    630, tg =  34.72 t/s, tg_3s =  34.89 t/s
+2026-12-02 15:12:20 [DEBUG]
+ 8.52.000.925 I slot print_timing: id  0 | task 8127 | n_gen =    734, tg =  34.67 t/s, tg_3s =  34.37 t/s
+2026-12-02 15:12:23 [DEBUG]
+ 8.55.027.744 I slot print_timing: id  0 | task 8127 | n_gen =    838, tg =  34.63 t/s, tg_3s =  34.36 t/s
+2026-12-02 15:12:26 [DEBUG]
+ 8.58.050.679 I slot print_timing: id  0 | task 8127 | n_gen =    942, tg =  34.60 t/s, tg_3s =  34.40 t/s
+2026-12-02 15:12:29 [DEBUG]
+ 9.01.052.006 I slot print_timing: id  0 | task 8127 | n_gen =   1045, tg =  34.58 t/s, tg_3s =  34.32 t/s
+2026-12-02 15:12:32 [DEBUG]
+ 9.04.068.894 I slot print_timing: id  0 | task 8127 | n_gen =   1149, tg =  34.57 t/s, tg_3s =  34.47 t/s
+2026-12-02 15:12:35 [DEBUG]
+ 9.07.093.509 I slot print_timing: id  0 | task 8127 | n_gen =   1253, tg =  34.55 t/s, tg_3s =  34.38 t/s
+2026-12-02 15:12:38 [DEBUG]
+ 9.10.110.344 I slot print_timing: id  0 | task 8127 | n_gen =   1357, tg =  34.55 t/s, tg_3s =  34.47 t/s
+2026-12-02 15:12:41 [DEBUG]
+ 9.13.114.731 I
+2026-12-02 15:12:41 [DEBUG]
+ slot print_timing: id  0 | task 8127 | n_gen =   1461, tg =  34.55 t/s, tg_3s =  34.62 t/s
+2026-12-02 15:12:44 [DEBUG]
+ 9.16.140.834 I slot print_timing: id  0 | task 8127 | n_gen =   1566, tg =  34.56 t/s, tg_3s =  34.70 t/s
+2026-12-02 15:12:47 [DEBUG]
+ 9.19.145.503 I slot print_timing: id  0 | task 8127 | n_gen =   1670, tg =  34.56 t/s, tg_3s =  34.61 t/s
+2026-12-02 15:12:50 [DEBUG]
+ 9.22.146.075 I slot print_timing: id  0 | task 8127 | n_gen =   1774, tg =  34.57 t/s, tg_3s =  34.66 t/s
+2026-12-02 15:12:53 [DEBUG]
+ 9.25.172.753 I slot print_timing: id  0 | task 8127 | n_gen =   1879, tg =  34.58 t/s, tg_3s =  34.69 t/s
+2026-12-02 15:12:56 [DEBUG]
+ 9.28.173.500 I slot print_timing: id  0 | task 8127 | n_gen =   1983, tg =  34.58 t/s, tg_3s =  34.66 t/s
+2026-12-02 15:12:59 [DEBUG]
+ 9.31.201.427 I slot print_timing: id  0 | task 8127 | n_gen =   2088, tg =  34.59 t/s, tg_3s =  34.68 t/s
+2026-12-02 15:13:02 [DEBUG]
+ 9.34.229.498 I slot print_timing: id  0 | task 8127 | n_gen =   2193, tg =  34.59 t/s, tg_3s =  34.68 t/s
+2026-12-02 15:13:05 [DEBUG]
+ 9.37.235.557 I slot print_timing: id  0 | task 8127 | n_gen =   2297, tg =  34.59 t/s, tg_3s =  34.60 t/s
+2026-12-02 15:13:08 [DEBUG]
+ 9.40.235.930 I slot print_timing: id  0 | task 8127 | n_gen =   2401, tg =  34.59 t/s, tg_3s =  34.66 t/s
+2026-12-02 15:13:11 [DEBUG]
+ 9.43.253.337 I slot print_timing: id  0 | task 8127 | n_gen =   2505, tg =  34.59 t/s, tg_3s =  34.47 t/s
+2026-12-02 15:13:14 [DEBUG]
+ 9.46.257.797 I slot print_timing: id  0 | task 8127 | n_gen =   2609, tg =  34.59 t/s, tg_3s =  34.62 t/s
+2026-12-02 15:13:17 [DEBUG]
+ 9.49.261.357 I slot print_timing: id  0 | task 8127 | n_gen =   2713, tg =  34.59 t/s, tg_3s =  34.63 t/s
+2026-12-02 15:13:20 [DEBUG]
+ 9.52.268.072 I slot print_timing: id  0 | task 8127 | n_gen =   2817, tg =  34.59 t/s, tg_3s =  34.59 t/s
+2026-12-02 15:13:23 [DEBUG]
+ 9.55.271.798 I slot print_timing: id  0 | task 8127 | n_gen =   2921, tg =  34.59 t/s, tg_3s =  34.62 t/s
+2026-12-02 15:13:25 [DEBUG]
+ 9.56.859.993 I slot print_timing: id  0 | task 8127 | prompt eval time =   17022.46 ms / 10066 tokens (    1.69 ms per token,   591.34 tokens per second)
+9.56.859.997 I slot print_timing: id  0 | task 8127 |        eval time =   86002.63 ms /  2976 tokens (   28.91 ms per token,    34.59 tokens per second)
+9.56.859.998 I slot print_timing: id  0 | task 8127 |       total time =  103025.09 ms / 13042 tokens
+9.56.859.998 I slot print_timing: id  0 | task 8127 |    graphs reused =      11024
+9.56.859.999 I slot print_timing: id  0 | task 8127 |   graph reallocs =          0    /     0        (same size) / (changed size)
+2026-12-02 15:13:25 [DEBUG]
+ 9.56.860.646 I slot      release: id  0 | task 8127 | stop processing: n_tokens = 13041, truncated = 0
+2026-12-02 15:13:25  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Finished streaming response
+2026-12-02 15:13:31 [DEBUG]
+ Received request: POST to /v1/chat/completions with body  {
+  "model": "qwen3.8-27b-heretic-abliterated-uncensored",
+  "stream": true,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Sei un Senior Cybersecurity Engineer (Red Team, Bl... <Truncated in logs> ...Threat) quando buca un endpoint.\n[END CONTEXT 7]\n\n"
+    },
+    {
+      "role": "user",
+      "content": "Dai miei appunti in “PC GD Infostealer.md”, riassu... <Truncated in logs> ...rtamento del payload e gli IoC chiave documentati."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>Scaletta: Vettore (repack Dark Souls), payl... <Truncated in logs> ...prima), purga cookie, 2FA TOTP su tutti i servizi."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli IoC di quell’infostealer, scrivim... <Truncated in logs> ...ndo le regole del mio file Yara e Sigma fix v2.md\n"
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente vuole una regola YARA per l'infost... <Truncated in logs> ...Sigma ti allerta in tempo reale sul comportamento."
+    },
+    {
+      "role": "user",
+      "content": "Analizza in profondità tutti gli estratti disponib... <Truncated in logs> ...udere l’indagine (es. hash, PCAP, C2, Event Logs)."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente chiede un'analisi approfondita e c... <Truncated in logs> ...secuzione in sandbox per software non certificato."
+    },
+    {
+      "role": "user",
+      "content": "Sulla base degli artefatti reali documentati in “P... <Truncated in logs> ...a. Non scrivere script PowerShell in questo turno."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente vuole una regola Sigma multi-docum... <Truncated in logs> ...nza la catena staging → persistenza del payload. |"
+    },
+    {
+      "role": "user",
+      "content": "Perfetto. Ora, sugli stessi identici artefatti del... <Truncated in logs> ...gli ultimi 7 giorni, con export opzionale in JSON."
+    },
+    {
+      "role": "assistant",
+      "content": "<think>L'utente chiede uno script PowerShell di li... <Truncated in logs> ...gola Sigma in SIEM avrebbe già generato l'alert. |"
+    },
+    {
+      "role": "user",
+      "content": "Rivedi la tabella MITRE ATT&CK da 17 righe che hai... <Truncated in logs> ...a confermate da log o PCAP (es. T1041, T1078.004)."
+    }
+  ],
+  "temperature": 0.6,
+  "max_tokens": 12288
+}
+2026-12-02 15:13:31  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Running chat completion on conversation with 12 messages.
+2026-12-02 15:13:31  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Streaming response...
+2026-12-02 15:13:31 [DEBUG]
+ 10.03.377.618 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 13041, t_last = 596796324
+2026-12-02 15:13:32 [DEBUG]
+ 10.03.719.106 I slot launch_slot_: id  0 | task 11112 | processing task, is_child = 0
+2026-12-02 15:13:32  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 0.0%
+2026-12-02 15:13:34  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 15.9%
+2026-12-02 15:13:36 [DEBUG]
+ 10.07.711.964 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =   2802, progress = 0.22, t =   3.99 s / 701.76 tokens per second
+2026-12-02 15:13:36  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 21.7%
+2026-12-02 15:13:37 [DEBUG]
+ 10.08.999.873 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =   3559, progress = 0.28, t =   5.28 s / 673.96 tokens per second
+2026-12-02 15:13:37  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 27.6%
+2026-12-02 15:13:40  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 43.5%
+2026-12-02 15:13:40 [DEBUG]
+ 10.11.917.059 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =   5607, progress = 0.43, t =   8.20 s / 683.96 tokens per second
+2026-12-02 15:13:43  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 59.3%
+2026-12-02 15:13:43 [DEBUG]
+ 10.15.312.636 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =   7655, progress = 0.59, t =  11.59 s / 660.28 tokens per second
+2026-12-02 15:13:47  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 75.2%
+2026-12-02 15:13:47 [DEBUG]
+ 10.18.798.212 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =   9703, progress = 0.75, t =  15.08 s / 643.48 tokens per second
+2026-12-02 15:13:50  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 91.1%
+2026-12-02 15:13:50 [DEBUG]
+ 10.22.428.437 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =  11751, progress = 0.91, t =  18.71 s / 628.08 tokens per second
+2026-12-02 15:13:52  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 96.0%
+2026-12-02 15:13:52 [DEBUG]
+ 10.24.233.542 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =  12383, progress = 0.96, t =  20.51 s / 603.62 tokens per second
+2026-12-02 15:13:53 [DEBUG]
+ 10.24.597.229 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =  12809, progress = 0.99, t =  20.88 s / 613.51 tokens per second
+2026-12-02 15:13:53  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 99.3%
+2026-12-02 15:13:53 [DEBUG]
+ 10.25.445.332 I slot print_timing: id  0 | task 11112 | prompt processing, n_tokens =  12895, progress = 1.00, t =  21.73 s / 593.52 tokens per second
+2026-12-02 15:13:53  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:13:54  [INFO]
+ [qwen3.8-27b-heretic-abliterated-uncensored] Prompt processing progress: 100.0%
+2026-12-02 15:13:57 [DEBUG]
+ 10.28.790.566 I slot print_timing: id  0 | task 11112 | n_gen =    104, tg =  34.33 t/s, tg_3s =  34.66 t/s
+2026-12-02 15:14:00 [DEBUG]
+ 10.31.817.501 I slot print_timing: id  0 | task 11112 | n_gen =    208, tg =  34.34 t/s, tg_3s =  34.36 t/s
+2026-12-02 15:14:03 [DEBUG]
+ 10.34.841.370 I slot print_timing: id  0 | task 11112 | n_gen =    312, tg =  34.36 t/s, tg_3s =  34.39 t/s
+2026-12-02 15:14:06 [DEBUG]
+ 10.37.863.343 I slot print_timing: id  0 | task 11112 | n_gen =    416, tg =  34.37 t/s, tg_3s =  34.41 t/s
+2026-12-02 15:14:09 [DEBUG]
+ 10.40.880.617 I slot print_timing: id  0 | task 11112 | n_gen =    519, tg =  34.33 t/s, tg_3s =  34.14 t/s
+2026-12-02 15:14:12 [DEBUG]
+ 10.43.887.541 I slot print_timing: id  0 | task 11112 | n_gen =    622, tg =  34.31 t/s, tg_3s =  34.25 t/s
+2026-12-02 15:14:15 [DEBUG]
+ 10.46.894.819 I slot print_timing: id  0 | task 11112 | n_gen =    725, tg =  34.31 t/s, tg_3s =  34.25 t/s
+2026-12-02 15:14:18 [DEBUG]
+ 10.49.908.090 I slot print_timing: id  0 | task 11112 | n_gen =    829, tg =  34.33 t/s, tg_3s =  34.51 t/s
+2026-12-02 15:14:21 [DEBUG]
+ 10.52.927.533 I slot print_timing: id  0 | task 11112 | n_gen =    933, tg =  34.34 t/s, tg_3s =  34.44 t/s
+2026-12-02 15:14:24 [DEBUG]
+ 10.55.939.363 I slot print_timing: id  0 | task 11112 | n_gen =   1036, tg =  34.33 t/s, tg_3s =  34.20 t/s
+2026-12-02 15:14:27 [DEBUG]
+ 10.58.942.247 I slot print_timing: id  0 | task 11112 | n_gen =   1139, tg =  34.33 t/s, tg_3s =  34.30 t/s
+2026-12-02 15:14:30 [DEBUG]
+ 11.01.944.966 I slot print_timing: id  0 | task 11112 | n_gen =   1241, tg =  34.30 t/s, tg_3s =  33.97 t/s
+2026-12-02 15:14:33 [DEBUG]
+ 11.04.949.095 I slot print_timing: id  0 | task 11112 | n_gen =   1344, tg =  34.30 t/s, tg_3s =  34.29 t/s
+2026-12-02 15:14:36 [DEBUG]
+ 11.07.973.521 I slot print_timing: id  0 | task 11112 | n_gen =   1448, tg =  34.30 t/s, tg_3s =  34.39 t/s
+2026-12-02 15:14:39 [DEBUG]
+ 11.10.993.056 I slot print_timing: id  0 | task 11112 | n_gen =   1552, tg =  34.31 t/s, tg_3s =  34.44 t/s
+2026-12-02 15:14:42 [DEBUG]
+ 11.14.014.132 I slot print_timing: id  0 | task 11112 | n_gen =   1656, tg =  34.32 t/s, tg_3s =  34.42 t/s
+2026-12-02 15:14:45 [DEBUG]
+ 11.17.040.473 I slot print_timing: id  0 | task 11112 | n_gen =   1760, tg =  34.32 t/s, tg_3s =  34.36 t/s
+2026-12-02 15:14:48 [DEBUG]
+ 11.20.062.927 I slot print_timing: id  0 | task 11112 | n_gen =   1864, tg =  34.33 t/s, tg_3s =  34.41 t/s
+2026-12-02 15:14:49 [DEBUG]
+ 11.20.935.207 I slot print_timing: id  0 | task 11112 | prompt eval time =   22071.23 ms / 12899 tokens (    1.71 ms per token,   584.43 tokens per second)
+11.20.935.211 I slot print_timing: id  0 | task 11112 |        eval time =   55144.84 ms /  1894 tokens (   29.13 ms per token,    34.33 tokens per second)
+11.20.935.212 I slot print_timing: id  0 | task 11112 |       total time =   77216.07 ms / 14793 tokens
+11.20.935.212 I slot print_timing: id  0 | task 11112 |    graphs reused =      12909
+11.20.935.213 I slot print_timing: id  0 | task 11112 |   graph reallocs =          0    /     0        (same size) / (changed size)
+11.20.936.172 I slot      release: id  0 | task 11112 | stop processing: n_tokens = 14792, truncated = 0
